@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Codes GTA - Accueil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Codes GTA - Guide Ultime</h1>
+</header>
+
+<nav>
+<a href="gta-v.html">GTA V</a>
+<a href="gta-sa.html">GTA SA</a>
+<a href="gta-iv.html">GTA IV</a>
+</nav>
+
+<div class="container">
+<h2>Bienvenue sur ton guide ultime des codes GTA !</h2>
+<p>Choisis ton jeu dans le menu pour découvrir tous les codes et cheats secrets.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<h1>GTA IV - Codes</h1>
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un code...">
+</div>
+<table id="gtaIVTable">
+<thead><tr><th>Code</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td>362-555-0100</td><td>Armes</td></tr>
+<tr><td>486-555-0100</td><td>Santé</td></tr>
+<tr><td>227-555-0142</td><td>Véhicule Comet</td></tr>
+<tr><td>359-555-0100</td><td>Véhicule Sanchez</td></tr>
+<tr><td>948-555-0100</td><td>Véhicule Jetmax</td></tr>
+<tr><td>625-555-0150</td><td>Mode invincible temporaire</td></tr>
+<tr><td>267-555-0150</td><td>Réduction du niveau de recherche</td></tr>
+<tr><td>227-555-0175</td><td>Spawn hélicoptère</td></tr>
+<tr><td>227-555-0147</td><td>Spawn Tank Rhino</td></tr>
+</tbody>
+</table>
+<script>
+// même script de recherche que GTA V
+</script>

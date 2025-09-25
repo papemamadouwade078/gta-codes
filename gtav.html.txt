@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA V - Codes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>GTA V - Codes</h1>
+</header>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="gta-v.html">GTA V</a>
+<a href="gta-sa.html">GTA SA</a>
+<a href="gta-iv.html">GTA IV</a>
+</nav>
+
+<div class="container">
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un code...">
+</div>
+
+<table id="gtaVTable">
+<thead>
+<tr><th>Code</th><th>Effet</th></tr>
+</thead>
+<tbody>
+<tr><td>PAINKILLER</td><td>Invincibilité 5 min</td></tr>
+<tr><td>FUGITIVE</td><td>Niveau de recherche max</td></tr>
+<tr><td>TURTLE</td><td>Santé et armure max</td></tr>
+<tr><td>COMET</td><td>Fait apparaître une voiture Comet</td></tr>
+<tr><td>HOTHANDS</td><td>Super coups de poing</td></tr>
+<tr><td>SNOWDAY</td><td>Routes glissantes</td></tr>
+<tr><td>SKYFALL</td><td>Fait apparaître le personnage en chute libre</td></tr>
+<tr><td>INCENDIARY</td><td>Munitions incendiaires</td></tr>
+<tr><td>LAWYERUP</td><td>Réduit le niveau de recherche</td></tr>
+<tr><td>DEADEYE</td><td>Mode visée slow motion</td></tr>
+</tbody>
+</table>
+
+<script>
+const searchInput = document.getElementById('searchInput');
+searchInput.addEventListener('keyup', function(){
+    const filter = searchInput.value.toUpperCase();
+    const table = document.getElementById('gtaVTable');
+    const trs = table.getElementsByTagName('tr');
+    for(let i=1;i<trs.length;i++){
+        const tds = trs[i].getElementsByTagName('td');
+        let match = false;
+        for(let j=0;j<tds.length;j++){
+            if(tds[j].textContent.toUpperCase().indexOf(filter)>-1){ match=true; break; }
+        }
+        trs[i].style.display = match?"":"none";
+    }
+});
+</script>
+</div>
+</body>
+</html>

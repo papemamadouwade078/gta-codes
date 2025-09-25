@@ -1,0 +1,22 @@
+<h1>GTA San Andreas - Codes</h1>
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un code...">
+</div>
+<table id="gtaSATable">
+<thead><tr><th>Code</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td>HESOYAM</td><td>Santé, armure et $250,000</td></tr>
+<tr><td>ROCKETMAN</td><td>Jetpack</td></tr>
+<tr><td>FULLCLIP</td><td>Munitions infinies</td></tr>
+<tr><td>AEZAKMI</td><td>Pas de recherche policière</td></tr>
+<tr><td>AIYPWZQP</td><td>Parachute</td></tr>
+<tr><td>JUMPJET</td><td>Hydravion/avion rapide</td></tr>
+<tr><td>VKYPQCF</td><td>Camion de feu</td></tr>
+<tr><td>OHDUDE</td><td>Helicoptère Hunter</td></tr>
+<tr><td>PROFESSIONALKILLER</td><td>Niveau de compétence armes max</td></tr>
+<tr><td>STICKLIKEGLUE</td><td>Voitures collent au sol</td></tr>
+</tbody>
+</table>
+<script>
+// même script de recherche que GTA V
+</script>
